@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>قسم الدواجن - Poultry</title>
+</head>
+<body>
+    <div id="navbar">
+        <a href="index.html">الرئيسية</a>
+        <a href="animals.html">حيوانات المزرعة</a>
+        <a href="crops.html">المحاصيل</a>
+        <a href="trees.html">الفواكه</a>
+        <a href="poultry.html">الدواجن</a>
+        <a href="#" onclick="localStorage.removeItem('isLoggedIn'); location.href='login.html'; return false;" style="color: red;">تسجيل الخروج</a>
+        <span id="cart-counter" style="background: #ff9800; color: white; padding: 2px 8px; border-radius: 50%; margin-right: 10px; font-weight: bold;">0</span>
+        <a href="cart.html" style="margin:0; padding:0;">🛒 السلة</a>
+    </div>
+
+    <div id="container">
+        <h1>قسم الدواجن والطيور</h1>
+        <p>منتجات طازجة يومياً وطيور برعاية صحية ممتازة.</p>
+
+        <div class="products-grid">
+            
+            <div class="card">
+                <img src="https://www.ifad.org/documents/48415603/50004724/tajikistan-poultry.jpg/092d4e51-4520-0b5a-5576-a51a61ee1bf5?version=1.0&t=1726656468690" alt="دجاج">
+                <h3>دجاج بلدي</h3>
+                <p>تربية طبيعية 100% وعلف عضوي.</p>
+                <span class="price">السعر: 50 ريال</span>
+                <button class="buy-btn">شراء الآن</button>
+            </div>
+
+            <div class="card">
+                 <img src="https://assets.puzzlefactory.com/puzzle/294/899/original.jpg" alt="الديك الرومي">
+                <h3>ديك رومي معبأ</h3>
+                <p>ديك رومي بجودة عالية.</p>
+                <span class="price">السعر: 80 ريال</span>
+                <button class="buy-btn">شراء الآن</button>
+            </div>
+
+            <div class="card">
+                <img src="https://www.elwafaafarm.com/img/innerPages/innerDuck3.jpg" alt="بط">
+                <h3>بط مسكوفي</h3>
+                <p>لحم جودة عالية وتربية طبيعية تماماً.</p>
+                <span class="price">السعر: 120 ريال</span>
+                <button class="buy-btn">شراء الآن</button>
+            </div>
+            <div class="card">
+                <img src="https://articles.hepper.com/wp-content/uploads/2023/08/Giant-Papillon-Rabbit-slowmotiongli-Shutterstock.webp" alt="ارانب">
+                <h3>أرانب بلدي</h3>
+                <p>تربية طبيعية 100% وعلف عضوي.</p>
+                <span class="price">السعر: 100 ريال</span>
+                <button class="buy-btn">شراء الآن</button>
+            </div>
+            <div class="card">
+                <img src="https://dreams.bondisback.com/wp-content/uploads/2024/12/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%B1%D8%A4%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D8%B2-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%85.webp" alt="الاوز">
+                <h3>أوز بلدي</h3>
+                <p>تربية طبيعية 100% وعلف عضوي.</p>
+                <span class="price">السعر: 150 ريال</span>
+                <button class="buy-btn">شراء الآن</button>
+            </div>
+            <div class="card">
+                <img src="https://www.vetdrgate.com/wp-content/uploads/2024/12/Pigeons_eating_rice.jpg" alt="حمام">
+                <p>حمام بلدي</p>
+                <p>تربية طبيعية 100% وعلف عضوي.</p>
+                <span class="price">السعر: 30 ريال</span>
+                <button class="buy-btn">شراء الآن</button>
+            </div>
+
+        </div>
+        
+        <br>
+        <a href="index.html" style="color: #2e7d32; font-weight: bold;">← العودة للرئيسية</a>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

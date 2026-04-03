@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>أشجار الفاكهة - Fruit Trees</title>
+</head>
+<body>
+    <div id="navbar">
+        <a href="index.html">الرئيسية</a>
+        <a href="animals.html">حيوانات المزرعة</a>
+        <a href="crops.html">المحاصيل</a>
+        <a href="trees.html">الفواكه</a>
+        <a href="poultry.html">الدواجن</a>
+        <a href="#" onclick="localStorage.removeItem('isLoggedIn'); location.href='login.html'; return false;" style="color: red;">تسجيل الخروج</a>
+        <span id="cart-counter" style="background: #ff9800; color: white; padding: 2px 8px; border-radius: 50%; margin-right: 10px; font-weight: bold;">0</span>
+        <a href="cart.html" style="margin:0; padding:0;">🛒 السلة</a>
+    </div>
+
+    <div id="container">
+        <h1>ركن الفواكه الطازجة</h1>
+        <p>فواكه موسمية ناضجة، تُقطف بعناية من أشجارنا إلى مائدتكم مباشرة.</p>
+
+        <div class="products-grid">
+            
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ868djAR5mIlAFnnjF---4paarCg48aQTr-g&s" alt="تفاح">
+                <h3>تفاح أحمر سكري</h3>
+                <p>صندوق وزن 2 كيلو، مقرمش وطبيعي بالكامل.</p>
+                <span class="price">السعر: 35 ريال</span>
+                <button class="buy-btn">شراء الآن</button>
+            </div>
+
+            <div class="card">
+                <img src="https://cdn.eremnews.com/media/1750e241-8e41-4b67-b3c9-89a013318a0d" alt="برتقال">
+                <h3>برتقال عصير (صيفي)</h3>
+                <p>غني بفيتامين C، مثالي للعصائر الفريش.</p>
+                <span class="price">السعر: 15 ريال</span>
+                <button class="buy-btn">شراء الآن</button>
+            </div>
+
+            <div class="card">
+                <img src="https://eco-fruits.com/wp-content/uploads/2019/12/banana-3.jpg" alt="موز">
+                <h3>موز بلدي ناضج</h3>
+                <p>قطف يومي، يتميز بمذاق حلو وقوام طري.</p>
+                <span class="price">السعر: 12 ريال</span>
+                <button class="buy-btn">شراء الآن</button>
+            </div>
+            <div class="card">
+                <img src="https://assets.nn.najah.edu/CACHE/images/uploads/weblog/2021/03/23/2_ytOAU8N/ff0f49d3fe8980775ba1e91477dd70b2.jpg" alt="خوخ">
+                <h3>خوخ</h3>
+                <p>خوخ ناضج، حلو وعصيري، مثالي للسلطات أو الأكل الطازج.</p>
+                <span class="price">السعر: 20 ريال</span>
+                <button class="buy-btn">شراء الآن</button>
+
+        </div>
+        <div class="card">
+            <img src="https://cbcsofra.com/wp-content/uploads/2023/02/07000-fig1.jpg" alt="فراوله">
+            <h3>فراولة عضوية</h3>
+            <p>سلة وزن 500 جرام، فراولة حمراء ناضجة
+            </p>
+            <span class="price">السعر: 25 ريال</span>
+            <button class="buy-btn">شراء الآن</button>
+        </div>
+        <div class="card">
+            <img src="https://cdn.altibbi.com/cdn/cache/1000x500/image/2023/02/23/858f81f52b28a45ecb2025f6a1d0d0ef.jpg.webp" alt="تين">
+            <h3>تين</h3>
+            <p>تين ناضج، حلو وعصيري، مثالي للسلطات أو الأكل الطازج.</p>
+            <span class="price">السعر: 30 ريال</span>
+            <button class="buy-btn">شراء الآن</button>
+        </div>
+        <br>
+        <a href="index.html" style="color: #2e7d32; font-weight: bold;">← العودة للرئيسية</a>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

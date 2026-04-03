@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>تسجيل الدخول - المزرعة</title>
+</head>
+<body>
+    <div id="navbar">
+        <a href="index.html">الرئيسية</a>
+        
+    </div>
+
+    <div id="container" style="max-width: 400px; margin-top: 100px;">
+        <h1>تسجيل الدخول</h1>
+        <p>البريد: admin@farm.com | الباسورد: 123456</p>
+        
+        <div style="text-align: right; margin-top: 20px;">
+            <input type="email" id="userEmail" placeholder="البريد الإلكتروني" style="width: 100%; padding: 12px; margin: 10px 0; border-radius: 8px; border: 1px solid #ddd; box-sizing: border-box;">
+            <input type="password" id="userPass" placeholder="كلمة المرور" style="width: 100%; padding: 12px; margin: 10px 0; border-radius: 8px; border: 1px solid #ddd; box-sizing: border-box;">
+            
+            <button id="submitLogin" class="buy-btn" style="width: 100%; padding: 12px; font-size: 18px;">دخول</button>
+            
+        </div>
+        <p id="errorMsg" style="color: red; display: none; margin-top: 10px;">بيانات الدخول غير صحيحة!</p>
+    </div>
+
+    <script>
+        // هذا الكود سيعمل بالتأكيد لأنه داخل الصفحة
+        document.getElementById('submitLogin').addEventListener('click', function() {
+            const email = document.getElementById('userEmail').value;
+            const pass = document.getElementById('userPass').value;
+            const error = document.getElementById('errorMsg');
+
+            if (email === "admin@farm.com" && pass === "123456") {
+                // حفظ حالة الدخول
+                localStorage.setItem('isLoggedIn', 'true');
+                alert("تم تسجيل الدخول بنجاح!");
+                window.location.href = "animals.html";
+            } else {
+                error.style.display = "block";
+            }
+        });
+    </script>
+</body>
+</html>

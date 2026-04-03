@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>حيوانات المزرعة - Farm Animals</title>
+</head>
+<body>
+   <div id="navbar">
+    <a href="index.html">الرئيسية</a>
+    <a href="animals.html">حيوانات المزرعة</a>
+    <a href="crops.html">المحاصيل</a>
+    <a href="trees.html">الأشجار المثمرة</a>
+    <a href="poultry.html">الدواجن</a>
+    <a href="javascript:void(0)" onclick="logoutNow()" style="color: #ff5252;">تسجيل الخروج</a>
+
+<script>
+function logoutNow() {
+    // 1. مسح حالة الدخول
+    localStorage.removeItem('isLoggedIn');
+    
+    // 2. إرسال المستخدم لصفحة تسجيل الدخول فوراً
+    window.location.replace("login.html"); 
+}
+</script>
+    <span id="cart-counter" style="background: #ff9800; color: white; padding: 2px 8px; border-radius: 50%; margin-right: 10px; font-weight: bold;">0</span>
+    <a href="cart.html" style="margin:0; padding:0;">🛒 السلة</a>
+</div>
+
+
+    <div id="container">
+        <h1>قائمة الحيوانات والمنتجات</h1>
+        <p>اختر من بين أفضل سلالاتنا ومنتجاتنا الطازجة</p>
+
+        <div class="products-grid">
+            
+            <div class="card">
+                <img src="https://invest.midanalmal.com/wp-content/uploads/2024/06/50.jpg" alt="أبقار">
+                <h3>أبقار هولشتاين</h3>
+                <p>إنتاج يومي وفير من الحليب الطازج.</p>
+                <span class="price">السعر: 15,000 ريال</span>
+                <button class="buy-btn">شراء الآن</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1484557985045-edf25e08da73?q=80&w=400" alt="أغنام">
+                <h3>أغنام بلدي</h3>
+                <p>تربية طبيعية 100% وعلف عضوي.</p>
+                <span class="price">السعر: 1,200 ريال</span>
+                <button class="buy-btn">شراء الآن</button>
+            </div>
+
+            <div class="card">
+                <img src="https://media.elbalad.news/2024/10/large/1021/0/371.jpg" alt="حمير">
+                <h3>حمير بلدي</h3>
+                <p>تربية طبيعية 100% وعلف عضوي.</p>
+                <span class="price">السعر: 2,000 ريال</span>
+                <button class="buy-btn">شراء الآن</button>
+            </div>
+            <div class="card">
+                <img src="https://agri.ahram.org.eg/Media/News/2025/1/28/19_2025-638736606968245315-824.jpg" alt="جاموس">
+                <h3>جاموس ايطالي</h3>
+                <p>حليب وفير ونسبه دهون عاليه</p>
+                <span class="price">السعر: 2,500 ريال</span>
+                <button class="buy-btn">شراء الآن</button>
+            </div>
+            <div class="card">
+                <img src="https://png.pngtree.com/thumb_back/fh260/background/20220405/pngtree-a-young-goat-kid-grazing-while-its-mother-stands-in-the-background-illuminated-by-the-warm-glow-of-a-sunset-backlight-photo-image_44884004.jpg" alt="ماعز">
+                <h3>ماعز الجبلي</h3>
+                <p>تربية طبيعية 100% وعلف عضوي.</p>
+                <span class="price">السعر: 800 ريال</span>
+                <button class="buy-btn">شراء الآن</button>
+            </div>
+            <div class="card">
+             <img src="https://img.mstaml.com/i169157574967930099/uploadedImage.jpg" alt="احصنه">   
+             <h3>احصنه بلدي</h3>
+             <p>تربية طبيعية 100% وعلف عضوي.</p>
+             <span class="price">السعر: 1,000 ريال</span>
+             <button class="buy-btn">شراء الآن</button>
+
+        </div>
+        </div>
+
+        
+        <br>
+        <a href="index.html" style="color: #2e7d32; font-weight: bold;">← العودة للرئيسية</a>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>

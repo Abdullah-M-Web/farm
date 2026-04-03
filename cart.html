@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>سلة المشتريات - My Farm</title>
+</head>
+<body>
+    <div id="navbar">
+        <a href="index.html">الرئيسية</a>
+        <a href="animals.html">المتجر</a>
+        <span id="cart-counter" style="background: #ff9800; color: white; padding: 2px 8px; border-radius: 50%;">0</span>
+    </div>
+
+    <div id="container">
+        <h1>سلة مشترياتك 🛒</h1>
+        <div id="cart-items" class="products-grid">
+            </div>
+        
+        <div id="cart-summary" style="margin-top: 30px; padding: 20px; border-top: 2px solid #2e7d32;">
+            <h3>الإجمالي: <span id="total-price">0</span> ريال</h3>
+            <button id="checkout-btn" class="buy-btn" style="background-color: #ff9800; font-size: 1.2em;">إتمام الطلب عبر واتساب ✅
+                
+            </button>
+            
+            <br><br>
+            <button onclick="clearCart()" style="background: none; border: none; color: red; cursor: pointer;">Empty Cart / تفريغ السلة</button>
+        </div>
+        
+        <a href="index.html" style="display: block; margin-top: 20px; color: #2e7d32;">← العودة للتسوق</a>
+    </div>
+
+    <script src="main.js"></script>
+    <script>
+        // كود خاص بصفحة السلة لعرض المنتجات
+        function displayCart() {
+            const cartItemsContainer = document.getElementById('cart-items');
+            const cart = JSON.parse(localStorage.getItem('farmCart')) || [];
+            let total = 0;
+
+            if (cart.length === 0) {
+                cartItemsContainer.innerHTML = "<p>السلة فارغة حالياً..</p>";
+                return;
+            }
+
+            cartItemsContainer.innerHTML = "";
+            cart.forEach((item, index) => {
+                const itemPrice = parseInt(item.price.replace(/[^0-9]/g, ''));
+                total += itemPrice;
+
+                cartItemsContainer.innerHTML += `
+                    <div class="card" style="flex-direction: row; align-items: center; justify-content: space-between;">
+                        <h4>${item.name}</h4>
+                        <span class="price">${item.price}</span>
+                        <button onclick="removeItem(${index})" style="background:red; color:white; border:none; border-radius:5px; padding:5px 10px;">حذف</button>
+                    </div>
+                `;
+            });
+
+            document.getElementById('total-price').innerText = total;
+        }
+
+        function removeItem(index) {
+            let cart = JSON.parse(localStorage.getItem('farmCart')) || [];
+            cart.splice(index, 1);
+            localStorage.setItem('farmCart', JSON.stringify(cart));
+            localStorage.setItem('cartCount', cart.length);
+            displayCart();
+            updateCartCounter();
+        }
+
+        function clearCart() {
+            localStorage.removeItem('farmCart');
+            localStorage.setItem('cartCount', 0);
+            displayCart();
+            updateCartCounter();
+        }
+        // أضف هذا الجزء داخل كود صفحة cart.html
+document.getElementById('checkout-btn').addEventListener('click', () => {
+    let cart = JSON.parse(localStorage.getItem('farmCart')) || [];
+    if (cart.length === 0) {
+        alert("السلة فارغة!");
+        return;
+    }
+
+    let message = "مرحباً، أريد طلب المنتجات التالية من المزرعة:\n";
+    cart.forEach(item => {
+        message += `- ${item.name} (${item.price})\n`;
+    });
+    
+    let total = document.getElementById('total-price').innerText;
+    message += `\nالإجمالي: ${total} ريال`;
+
+    // ضع رقمك هنا بدلاً من الاصفار (مثال: 96650...)
+    const phoneNumber = "201228579698"; 
+    window.open(`https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`, '_blank');
+});
+
+        // تشغيل العرض عند فتح الصفحة
+        displayCart();
+    </script>
+</body>
+</html>

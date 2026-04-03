@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>المحاصيل الزراعية - Crops</title>
+</head>
+<body>
+    <div id="navbar">
+        <a href="index.html">الرئيسية</a>
+        <a href="animals.html">حيوانات المزرعة</a>
+        <a href="crops.html">المحاصيل</a>
+        <a href="trees.html">الأشجار المثمرة</a>
+        <a href="poultry.html">الدواجن</a>
+        <a href="#" onclick="localStorage.removeItem('isLoggedIn'); location.href='login.html'; return false;" style="color: red;">تسجيل الخروج</a>
+        <span id="cart-counter" style="background: #ff9800; color: white; padding: 2px 8px; border-radius: 50%; margin-right: 10px; font-weight: bold;">0</span>
+       <a href="cart.html" style="margin:0; padding:0;">🛒 السلة</a>
+    </div>
+
+    <div id="container">
+        <h1>محاصيل المزرعة الطازجة</h1>
+        <p>قطاف اليوم من خيرات أرضنا، طبيعية 100% وبدون مواد كيميائية.</p>
+
+        <div class="products-grid">
+            
+            <div class="card">
+                <img src="https://png.pngtree.com/thumb_back/fh260/background/20240701/pngtree-small-red-tomatoes-in-a-wicker-basket-on-an-old-wooden-image_15838153.jpg" alt="طماطم">
+                <h3>طماطم عضوية</h3>
+                <p>سلة وزن 3 كيلو جرام، طعم أصيل ولون زاهي.</p>
+                <span class="price">السعر: 25 ريال</span>
+                <button class="buy-btn">شراء الآن</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1518843875459-f738682238a6?q=80&w=400" alt="خضروات">
+                <h3>خضروات مشكلة</h3>
+                <p>تشكيلة من الفلفل، الخيار، والباذنجان الطازج.</p>
+                <span class="price">السعر: 40 ريال</span>
+                <button class="buy-btn">شراء الآن</button>
+            </div>
+
+            <div class="card">
+                <img src="https://arsco.org/wp-content/uploads/2024/02/StudiesDetail240820023612.jpg" alt="قمح">
+                <h3>قمح بلدي (كيس)</h3>
+                <p>حبوب قمح كاملة مطحونة أو غير مطحونة (5 كيلو).</p>
+                <span class="price">السعر: 60 ريال</span>
+                <button class="buy-btn">شراء الآن</button>
+            </div>
+            <div class="card">
+                <img src="https://mtroyal.com.tr/ar/wp-content/uploads/2025/04/%D8%A8%D9%8A%D8%B9-%D8%B0%D8%B1%D8%A9-%D8%B5%D9%81%D8%B1%D8%A7%D8%A1-%D8%B9%D9%84%D9%81%D9%8A%D8%A9-%D9%88%D8%BA%D8%B0%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A8%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AC%D9%85%D9%84%D8%A9.jpg" alt="ذرة">
+                <h3>ذرة صفراء (كيس)</h3>
+                <p>ذرة صفراء طازجة مطحونة (5 كيلو).</p>
+                <span class="price">السعر: 75 ريال</span>
+                <button class="buy-btn">شراء الآن</button>
+            </div>
+            <div class="card">
+                <img src="https://png.pngtree.com/thumb_back/fh260/background/20250705/pngtree-fresh-organic-potatoes-pile-of-yellow-closeup-image_17589692.webp" alt="بطاطس">
+                <h3>بطاطس حمراء</h3>
+                <p>سلة وزن 5 كيلو جرام، بطاطس طازجة ومقرمشة.</p>
+                <span class="price">السعر: 30 ريال</span>
+                <button class="buy-btn">شراء الآن</button>
+
+        </div>
+        <div class="card">
+                <img src="https://www.balagh.com/upload_list/source/Article/Hawa/Old/6.Benefits-of-cabbage.jpg" alt="ملفوف">
+                <h3>ملفوف أخضر</h3>
+                <p>رأس ملفوف أخضر طازج، مثالي للسلطات والشوربات.</p>
+                <span class="price">السعر: 15 ريال</span>
+                <button class="buy-btn">شراء الآن</button>
+            </div>
+        </div>
+        
+        <br>
+        <a href="index.html" style="color: #2e7d32; font-weight: bold;">← العودة للرئيسية</a>
+    </div>
+
+    <script src="main.js"></script> </body>
+</html>

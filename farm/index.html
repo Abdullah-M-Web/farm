@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>farm</title>
+</head>
+<body>
+      <div id="navbar">
+    <a href="animals.html">Farm Animals</a>
+    <a href="crops.html">Crops</a>
+    <a href="trees.html">Fruit Trees</a>
+    <a href="poultry.html">Poultry</a>
+    <a href="login.html">login</a>
+    <a href="#" onclick="localStorage.removeItem('isLoggedIn'); location.href='login.html'; return false;" style="color: red;">تسجيل الخروج</a>
+      </div>
+    <div id="container">
+<img src="https://m.media-amazon.com/images/I/71sXWLWi9CL._AC_UF1000,1000_QL80_.jpg">
+        <h1>Welcome to the Farm</h1>
+        <p>Enjoy the peaceful atmosphere and beautiful scenery of our farm.</p>
+        <button id="explore" onclick="window.location.href='login.html'">Explore Farm</button>
+        
+    </div>
+    
+
+ <script src="main.js"></script>   
+</body>
+</html>
