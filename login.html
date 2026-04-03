@@ -9,36 +9,50 @@
 <body>
     <div id="navbar">
         <a href="index.html">الرئيسية</a>
-        
     </div>
 
-    <div id="container" style="max-width: 400px; margin-top: 100px;">
+    <div id="container" style="max-width: 400px; margin-top: 100px; margin-left: auto; margin-right: auto;">
         <h1>تسجيل الدخول</h1>
-        <p>البريد: admin@farm.com | الباسورد: 123456</p>
+        <p>يرجى إدخال بياناتك للدخول إلى النظام</p>
         
         <div style="text-align: right; margin-top: 20px;">
-            <input type="email" id="userEmail" placeholder="البريد الإلكتروني" style="width: 100%; padding: 12px; margin: 10px 0; border-radius: 8px; border: 1px solid #ddd; box-sizing: border-box;">
-            <input type="password" id="userPass" placeholder="كلمة المرور" style="width: 100%; padding: 12px; margin: 10px 0; border-radius: 8px; border: 1px solid #ddd; box-sizing: border-box;">
+            <input type="text" id="userName" placeholder="الاسم الكامل" style="width: 100%; padding: 12px; margin: 10px 0; border-radius: 8px; border: 1px solid #ddd; box-sizing: border-box;" required>
             
-            <button id="submitLogin" class="buy-btn" style="width: 100%; padding: 12px; font-size: 18px;">دخول</button>
+            <input type="email" id="userEmail" placeholder="البريد الإلكتروني" style="width: 100%; padding: 12px; margin: 10px 0; border-radius: 8px; border: 1px solid #ddd; box-sizing: border-box;" required>
+            
+            <input type="tel" id="userPhone" placeholder="رقم الهاتف" style="width: 100%; padding: 12px; margin: 10px 0; border-radius: 8px; border: 1px solid #ddd; box-sizing: border-box;" required>
+            
+            <button id="submitLogin" class="buy-btn" style="width: 100%; padding: 12px; font-size: 18px; margin-top: 10px;">دخول</button>
             
         </div>
-        <p id="errorMsg" style="color: red; display: none; margin-top: 10px;">بيانات الدخول غير صحيحة!</p>
+        <p id="errorMsg" style="color: red; display: none; margin-top: 10px;">يرجى تعبئة جميع الحقول بشكل صحيح!</p>
     </div>
 
     <script>
-        // هذا الكود سيعمل بالتأكيد لأنه داخل الصفحة
         document.getElementById('submitLogin').addEventListener('click', function() {
-            const email = document.getElementById('userEmail').value;
-            const pass = document.getElementById('userPass').value;
+            // جلب القيم من الحقول وحذف المسافات الزائدة
+            const name = document.getElementById('userName').value.trim();
+            const email = document.getElementById('userEmail').value.trim();
+            const phone = document.getElementById('userPhone').value.trim();
             const error = document.getElementById('errorMsg');
 
-            if (email === "admin@farm.com" && pass === "123456") {
-                // حفظ حالة الدخول
+            // التحقق من أن جميع الحقول غير فارغة
+            if (name !== "" && email !== "" && phone !== "") {
+                
+                // إخفاء رسالة الخطأ إن كانت ظاهرة
+                error.style.display = "none";
+
+                // حفظ حالة الدخول وبيانات المستخدم
                 localStorage.setItem('isLoggedIn', 'true');
-                alert("تم تسجيل الدخول بنجاح!");
+                localStorage.setItem('userName', name);
+                localStorage.setItem('userEmail', email);
+                localStorage.setItem('userPhone', phone);
+                
+                // رسالة ترحيبية وتوجيه المستخدم
+                alert("تم تسجيل الدخول بنجاح! أهلاً بك يا " + name);
                 window.location.href = "animals.html";
             } else {
+                // إظهار رسالة الخطأ في حال ترك حقل فارغ
                 error.style.display = "block";
             }
         });
